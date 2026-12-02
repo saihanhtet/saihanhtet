@@ -580,6 +580,8 @@
   background: transparent;
   color: var(--s-text);
   font-size: 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: border-color 160ms var(--s-ease);
 }
@@ -870,11 +872,10 @@
   .chapter h3 { font-size: 30px; }
   .hero-sub { font-size: 17px; line-height: 28px; }
   .grades { grid-template-columns: 1fr; }
-  .grade { grid-template-columns: 56px 1fr; align-items: center; }
+  .grade { grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: center; }
+  .grade b { min-width: 32px; }
   .photos-2, .photos-3, .photos-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .photos-3 .snap:last-child { grid-column: 1 / -1; }
-  .shipped { grid-template-columns: 1fr; }
-  .ship.lead { grid-column: auto; grid-template-columns: 1fr; }
   .photos-4 .snap:last-child { grid-column: 1 / -1; }
   .pass { grid-template-columns: 1fr; -webkit-mask: none; mask: none; }
   .pass-stub { border-left: 0; border-top: 1.5px dashed rgba(42, 32, 24, 0.25); grid-template-columns: auto auto minmax(0, 1fr); align-items: center; gap: 12px; }
@@ -973,3 +974,12 @@
 .ship a.go { display: inline-flex; align-items: center; gap: 4px; font-size: 14px; white-space: nowrap; transition: color 160ms var(--s-ease); }
 .ship a.go:hover { color: var(--s-accent); }
 .ship a.go svg { width: 16px; height: 16px; stroke-width: 1.5; }
+.ship .foot .stack { min-width: 0; }
+
+/* shipped cards stack on narrow screens; kept after the base rules so they win */
+@media (max-width: 760px) {
+  .shipped { grid-template-columns: 1fr; gap: 16px; }
+  .ship.lead { grid-column: auto; grid-template-columns: 1fr; gap: 20px; padding: 12px 12px 24px; }
+  .ship.lead .ship-text { padding: 0 12px; }
+  .ship.lead h3 { font-size: 32px; }
+}
