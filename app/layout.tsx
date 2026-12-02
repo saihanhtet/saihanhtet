@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     description,
     url: "https://saihanhtet.vercel.app",
     siteName: "Sai Han Htet",
-    images: [{ url: "/photos/hero.jpg", width: 800, height: 800, alt: "Sai Han Htet" }],
+    images: [{ url: "/photos/hero.jpg", width: 1400, height: 1400, alt: "Sai Han Htet" }],
     type: "profile",
   },
   twitter: { card: "summary_large_image", images: ["/photos/hero.jpg"] },

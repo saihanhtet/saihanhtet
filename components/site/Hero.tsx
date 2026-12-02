@@ -33,15 +33,15 @@ export default function Hero() {
             <figure className="polaroid" style={{ margin: 0 }}>
               <Image
                 src="/photos/hero.jpg"
-                alt="Sai Han Htet in a white polo shirt at an outdoor cafe under string lights at dusk"
-                width={800}
-                height={800}
+                alt="Sai Han Htet smiling on a sofa in a bright lounge with bookshelves"
+                width={1400}
+                height={1400}
                 priority
                 sizes="(max-width: 960px) 380px, 420px"
               />
               <figcaption>
-                <span>Sai Han Htet · Ivan</span>
-                <span>Software engineer</span>
+                <span>Ivan, Bangkok</span>
+                <span>Sep 2024</span>
               </figcaption>
             </figure>
             <div className="hero-np">
