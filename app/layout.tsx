@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { DM_Sans, Newsreader, JetBrains_Mono, Noto_Sans_Myanmar } from "next/font/google";
+import { DM_Sans, Newsreader, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "next-themes";
 
@@ -12,15 +13,15 @@ const display = Newsreader({
   display: "swap",
 });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", weight: ["400", "500"], display: "swap" });
-const myanmar = Noto_Sans_Myanmar({
-  subsets: ["myanmar"],
+const myanmar = localFont({
+  src: "./fonts/NamKhoneGrand.ttf",
   variable: "--font-mm",
-  weight: ["400", "500"],
+  weight: "400",
   display: "swap",
 });
 
 const description =
-  "Sai Han Htet (Ivan) is a full-stack developer from Myanmar, based in Bangkok. His story from Yangon to Bangkok, his work, projects and studies.";
+  "Sai Han Htet (Ivan) is a software engineer from Myanmar, based in Bangkok. His story from Yangon to Bangkok, his work, projects and studies.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://saihanhtet.vercel.app"),
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     description,
     url: "https://saihanhtet.vercel.app",
     siteName: "Sai Han Htet",
-    images: [{ url: "/photos/hero.jpg", width: 1400, height: 1400, alt: "Sai Han Htet" }],
+    images: [{ url: "/photos/hero.jpg", width: 800, height: 800, alt: "Sai Han Htet" }],
     type: "profile",
   },
   twitter: { card: "summary_large_image", images: ["/photos/hero.jpg"] },

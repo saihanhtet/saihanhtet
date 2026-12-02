@@ -5,7 +5,7 @@
 export const profile = {
   name: "Sai Han Htet",
   nickname: "Ivan",
-  role: "Full-stack developer",
+  role: "Software engineer",
   base: "Bangkok, Thailand",
   from: "Yangon, Myanmar",
   email: "sai.hanhtetsan@gmail.com",
@@ -21,7 +21,7 @@ export const facts = [
   { label: "Born in", value: "Mandalay" },
   { label: "Grew up in", value: "Yangon" },
   { label: "Lives in", value: "Bangkok" },
-  { label: "First code", value: "Python, at 13" },
+  { label: "Works at", value: "DataSea" },
 ];
 
 export type Photo = { src: string; alt: string; caption: string; w: number; h: number };
@@ -47,15 +47,30 @@ export const chapters: Chapter[] = [
     title: "Where it started",
     body: [
       "I was born in Mandalay and grew up in Yangon, going to school in Tamwe township.",
+      "Some of my favourite memories are family days at Shwedagon Pagoda and getting soaked every Thingyan, the water festival that welcomes the new year.",
       "At 13 I wrote my first lines of Python. A computer will patiently do anything you can explain to it clearly — I liked that then, and I still do.",
     ],
     photos: [
       {
-        src: "/photos/yangon-room.jpg",
-        alt: "Ivan taking a mirror selfie with big headphones on, in his room in Yangon",
-        caption: "My corner in Yangon, headphones on",
-        w: 843,
-        h: 1200,
+        src: "/photos/shwedagon-family.jpg",
+        alt: "Ivan as a child in a golden ceremonial costume with his family at Shwedagon Pagoda",
+        caption: "With my family at Shwedagon Pagoda",
+        w: 720,
+        h: 960,
+      },
+      {
+        src: "/photos/shwedagon-procession.jpg",
+        alt: "A family procession with golden umbrellas going up the escalator at Shwedagon Pagoda",
+        caption: "Golden umbrellas, all the way up",
+        w: 720,
+        h: 960,
+      },
+      {
+        src: "/photos/thingyan.jpg",
+        alt: "Young Ivan in a yellow T-shirt holding a water gun on a wet Yangon street during Thingyan",
+        caption: "Thingyan in Yangon, armed and ready",
+        w: 620,
+        h: 810,
       },
     ],
   },
@@ -75,6 +90,15 @@ export const chapters: Chapter[] = [
       { label: "IGCSE Physics", value: "A" },
       { label: "BTEC Level 3 Diploma in IT", value: "Distinction" },
     ],
+    photos: [
+      {
+        src: "/photos/yangon-room.jpg",
+        alt: "Ivan taking a mirror selfie with big headphones on, at home in Yangon",
+        caption: "Headphones on, studying at home in Yangon",
+        w: 702,
+        h: 1000,
+      },
+    ],
   },
   {
     id: "teaching",
@@ -83,7 +107,7 @@ export const chapters: Chapter[] = [
     years: "2022 – 2023",
     title: "Teaching what I had just learned",
     body: [
-      "Light English Class For All gave me my first job: teaching IGCSE O Level Computer Science to students not much younger than me.",
+      "In February 2022, Light English Class For All gave me my first job: teaching IGCSE O Level Computer Science to students not much younger than me.",
       "I planned the lessons, kept the class schedules and student records, and built the school a website. Teaching made me a better learner — you only really understand something once you can explain it kindly to someone else.",
     ],
     photos: [
@@ -119,8 +143,8 @@ export const chapters: Chapter[] = [
         src: "/photos/yangon-airport.jpg",
         alt: "A plane at the gate, seen through the departure lounge windows at Yangon airport",
         caption: "Yangon airport, waiting to board",
-        w: 1600,
-        h: 739,
+        w: 1526,
+        h: 470,
       },
       {
         src: "/photos/flight-wing.jpg",
@@ -153,7 +177,8 @@ export const chapters: Chapter[] = [
     title: "Building, studying, building",
     body: [
       "In Bangkok I finished a Higher Diploma in Software Engineering with Lithan, then moved on to the University of Roehampton's BSc in Computer Science.",
-      "Alongside class I work: first remotely with CLaaS2SaaS on Power Platform apps, and now as the full-stack developer for Seinn Yaung So Manufacturing, looking after the e-commerce site the business runs on every day. In the evenings I build small tools for people back home.",
+      "Alongside class I started working: an internship with CLaaS2SaaS building Power Platform apps, then software engineering for Seinn Yaung So's machinery marketplace and Workify's maintenance platform. Today I'm a software engineer at DataSea, an AI training-data company, working remotely from Bangkok.",
+      "In the evenings I build small tools for people back home, and I've started learning cybersecurity too.",
     ],
     photos: [
       {
@@ -174,9 +199,9 @@ export const next = {
 
 export const bio = {
   short:
-    "Sai Han Htet (Ivan) is a full-stack developer from Myanmar, based in Bangkok. Born in Mandalay in 2006 and raised in Yangon, he taught himself to code at 13, earned A grades in IGCSE Computer Science and Physics, and taught IGCSE Computer Science before he turned 18.",
+    "Sai Han Htet (Ivan) is a software engineer from Myanmar, based in Bangkok. Born in Mandalay in 2006 and raised in Yangon, he taught himself to code at 13, earned A grades in IGCSE Computer Science and Physics, and taught IGCSE Computer Science before he turned 18.",
   long:
-    "Since moving to Thailand in 2023 he has completed a Higher Diploma in Software Engineering, studied for a BSc in Computer Science with the University of Roehampton, and worked on production software: Power Platform apps for CLaaS2SaaS and, today, the e-commerce platform of Seinn Yaung So Manufacturing. In his own time he builds tools in and for his community — a point-of-sale system for his family's shop in Yangon, a Burmese voice-over studio, and an app that reminds foreigners in Thailand of their 90-day reports.",
+    "Since moving to Thailand in 2023 he has completed a Higher Diploma in Software Engineering, studied for a BSc in Computer Science with the University of Roehampton, and shipped production software at CLaaS2SaaS, Seinn Yaung So Manufacturing and Workify. He is now a software engineer at DataSea. In his own time he builds tools in and for his community — a point-of-sale system for his family's shop in Yangon, a Burmese voice-over studio, and an app that reminds foreigners in Thailand of their 90-day reports.",
   values: [
     {
       title: "Software in my own language",
@@ -195,24 +220,38 @@ export const bio = {
 
 export const work = [
   {
-    role: "Full-stack developer",
-    org: "Seinn Yaung So Manufacturing Co., Ltd",
-    where: "Bangkok",
-    years: "2026 – now",
-    body: "Own the company's e-commerce site end to end: front-end and back-end changes, product and dealer data, performance, documentation and day-to-day support for the team.",
+    role: "Software engineer",
+    org: "DataSea",
+    where: "Remote · Los Angeles",
+    years: "Aug 2026 – now",
+    body: "Build the website and lead funnel for an AI training-data company: marketing pages, inquiry and waitlist flows, and the admin panel the team uses to follow up.",
   },
   {
-    role: "Technology associate",
+    role: "Software engineer",
+    org: "Workify",
+    where: "Remote · United States",
+    years: "May – Jul 2026",
+    body: "Worked on Workify's web platform for machinery dealers, which brings maintenance, assets and repair knowledge into one place.",
+  },
+  {
+    role: "Software engineer",
+    org: "Seinn Yaung So Manufacturing Co., Ltd",
+    where: "Hybrid · Thailand",
+    years: "Jan – May 2026",
+    body: "Built and maintained the company's bilingual machinery marketplace: front-end and back-end changes, product and dealer data, performance, documentation and support.",
+  },
+  {
+    role: "Technology associate (intern)",
     org: "CLaaS2SaaS",
-    where: "Remote",
-    years: "2025 – 2026",
+    where: "Remote · Singapore",
+    years: "Apr 2025 – Jan 2026",
     body: "Built business apps and automated workflows with Power Apps, Power Pages and Dataverse; worked on full-stack, UI and cloud-migration projects.",
   },
   {
     role: "Computer science instructor",
     org: "Light English Class For All",
-    where: "Yangon",
-    years: "2022 – 2023",
+    where: "Hybrid · Yangon",
+    years: "Feb 2022 – Mar 2023",
     body: "Taught the IGCSE O Level Computer Science curriculum, planned lessons and schedules, kept student records, and built the school's website.",
   },
   {
@@ -221,6 +260,42 @@ export const work = [
     where: "Yangon",
     years: "2020",
     body: "Helped distribute food and medicine to affected families and organise community outreach.",
+  },
+];
+
+export type Shipped = {
+  name: string;
+  role: string;
+  what: string;
+  stack: string[];
+  href: string;
+  image: string;
+};
+
+export const shipped: Shipped[] = [
+  {
+    name: "DataSea",
+    role: "Software engineer · 2026 – now",
+    what: "Website for an AI training-data company, with contact and waitlist funnels and an admin panel for leads.",
+    stack: ["Next.js", "React", "Supabase", "Resend"],
+    href: "https://www.joindatasea.com/",
+    image: "/photos/work-datasea.jpg",
+  },
+  {
+    name: "Seinn Yaung So",
+    role: "Software engineer · 2026",
+    what: "Bilingual Burmese–English marketplace for a Yangon farm-machinery company: showroom, sales, spare parts and service.",
+    stack: ["Next.js", "next-intl", "Prisma", "Supabase"],
+    href: "https://seinnyaungso.com/en",
+    image: "/photos/work-seinnyaungso.jpg",
+  },
+  {
+    name: "Workify",
+    role: "Software engineer · 2026",
+    what: "Maintenance and asset-management platform for machinery dealers, from fault alerts to guided repair.",
+    stack: ["Next.js", "Supabase", "Drizzle", "Stripe"],
+    href: "https://joinworkify.com/",
+    image: "/photos/work-workify.jpg",
   },
 ];
 
@@ -305,9 +380,13 @@ export const education = [
 ];
 
 export const certificates = [
+  { title: "Introduction to Cybersecurity", org: "Cisco Networking Academy", years: "Feb 2026" },
+  { title: "NDG Linux Unhatched", org: "Cisco Networking Academy", years: "Feb 2026" },
+  { title: "AWS Academy Cloud Architecting", org: "Amazon Web Services", years: "Jul 2023" },
+  { title: "AWS Academy Cloud Foundations", org: "Amazon Web Services", years: "Mar 2023" },
+  { title: "JavaScript Algorithms and Data Structures", org: "freeCodeCamp", years: "Jan 2023" },
   { title: "Fundamental IT Engineer (FE)", org: "ITPEC", years: "2022 – 2023" },
-  { title: "Introduction to Cybersecurity", org: "Cisco Networking Academy" },
-  { title: "Linux Unhatched", org: "Cisco Networking Academy" },
+  { title: "Responsive Web Design", org: "freeCodeCamp", years: "Nov 2021" },
 ];
 
 export const toolbox = [
@@ -316,7 +395,7 @@ export const toolbox = [
   { group: "Apps", items: ["React Native / Expo", "Electron", "Electrobun", "Flutter"] },
   { group: "Data", items: ["PostgreSQL", "SQLite", "MongoDB", "Supabase", "Neon"] },
   { group: "Business", items: ["Power Apps", "Power Pages", "Dataverse"] },
-  { group: "Everyday", items: ["Git", "Linux", "Vercel"] },
+  { group: "Everyday", items: ["Git", "Linux", "AWS", "Vercel"] },
 ];
 
 export const languages = [

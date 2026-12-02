@@ -18,7 +18,8 @@ export default function Hero() {
             </h1>
             <p className="hero-sub">
               I&apos;m Sai Han Htet — friends call me Ivan. I started coding in Yangon at 13, taught
-              computer science before I was 18, and now build full-stack products in Bangkok.
+              computer science before I was 18, and today I&apos;m a software engineer at DataSea, working from
+              Bangkok.
             </p>
             <div className="hero-actions">
               <a className="btn btn-primary" href="#story">
@@ -32,15 +33,15 @@ export default function Hero() {
             <figure className="polaroid" style={{ margin: 0 }}>
               <Image
                 src="/photos/hero.jpg"
-                alt="Sai Han Htet smiling on a sofa in a bright lounge with bookshelves"
-                width={1400}
-                height={1400}
+                alt="Sai Han Htet in a white polo shirt at an outdoor cafe under string lights at dusk"
+                width={800}
+                height={800}
                 priority
                 sizes="(max-width: 960px) 380px, 420px"
               />
               <figcaption>
-                <span>Ivan, Bangkok</span>
-                <span>Sep 2024</span>
+                <span>Sai Han Htet · Ivan</span>
+                <span>Software engineer</span>
               </figcaption>
             </figure>
             <div className="hero-np">
