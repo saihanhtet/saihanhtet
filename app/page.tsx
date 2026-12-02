@@ -1,24 +1,25 @@
-import Header from "@/components/header/Header";
-import Home from "@/components/home/Home";
-import About from "@/components/about/About";
-import Skill from "@/components/skill/Skill";
-import Education from "@/components/education/Education";
-import Experience from "@/components/experience/Experience";
-import Works from "@/components/works/Works";
-import Contact from "@/components/contact/Contact";
-import Footer from "@/components/footer/Footer";
+import Header from "@/components/site/Header";
+import Hero from "@/components/site/Hero";
+import Journey from "@/components/site/Journey";
+import About from "@/components/site/About";
+import Work from "@/components/site/Work";
+import Projects from "@/components/site/Projects";
+import Learning from "@/components/site/Learning";
+import Contact from "@/components/site/Contact";
+import Footer from "@/components/site/Footer";
+import "@/components/site/site.css";
 
 export default function Page() {
   return (
     <>
       <Header />
-      <main className="pages">
-        <Home />
+      <main>
+        <Hero />
+        <Journey />
         <About />
-        <Skill />
-        <Experience />
-        <Education />
-        <Works />
+        <Work />
+        <Projects />
+        <Learning />
         <Contact />
       </main>
       <Footer />
