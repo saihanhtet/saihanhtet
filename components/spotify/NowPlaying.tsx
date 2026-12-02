@@ -56,11 +56,11 @@ const NowPlaying = () => {
           <SpotifyIcon />
           {track.isPlaying ? (
             <>
-              <span className="np-status">Now Playing</span>
+              <span className="np-status">Listening now</span>
               <EqBars />
             </>
           ) : (
-            <span className="np-status">Last Played</span>
+            <span className="np-status">Last played</span>
           )}
         </div>
         <div className="np-title">{track.title}</div>
