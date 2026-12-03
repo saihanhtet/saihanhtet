@@ -1,0 +1,4 @@
+Contact: mailto:sai.hanhtetsan@gmail.com
+Expires: 2027-12-03T00:00:00.000Z
+Preferred-Languages: en, my
+Canonical: https://saihanhtet.vercel.app/.well-known/security.txt
