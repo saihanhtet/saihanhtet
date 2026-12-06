@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { DM_Sans, Newsreader, JetBrains_Mono } from "next/font/google";
-import localFont from "next/font/local";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "next-themes";
 
@@ -13,12 +12,6 @@ const display = Newsreader({
   display: "swap",
 });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", weight: ["400", "500"], display: "swap" });
-const myanmar = localFont({
-  src: "./fonts/NamKhoneGrand.ttf",
-  variable: "--font-mm",
-  weight: "400",
-  display: "swap",
-});
 
 const description =
   "Sai Han Htet (Ivan) is a software engineer from Myanmar, based in Bangkok. His story from Yangon to Bangkok, his work, projects and studies.";
@@ -49,7 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={cn(sans.variable, display.variable, mono.variable, myanmar.variable)}
+      className={cn(sans.variable, display.variable, mono.variable)}
       suppressHydrationWarning
     >
       <body>

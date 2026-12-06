@@ -10,11 +10,10 @@ export default function Hero() {
         <div className="hero-grid">
           <div>
             <p className="hello">
-              <span className="mm" lang="my">မင်္ဂလာပါ</span>
-              <span className="eyebrow">mingalaba · hello</span>
+              <span className="eyebrow">hello</span>
             </p>
             <h1 className="h1">
-              A developer from <em>Myanmar</em>, building software with care
+              A developer building software with <em>care</em>
             </h1>
             <p className="hero-sub">
               I&apos;m Sai Han Htet — friends call me Ivan. I started coding in Yangon at 13, taught

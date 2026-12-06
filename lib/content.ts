@@ -194,7 +194,7 @@ export const chapters: Chapter[] = [
 
 export const next = {
   title: "What comes next",
-  body: "I want to go deeper — a full computer science degree abroad on scholarship, with Taiwan at the top of my list — and keep building software for people in Myanmar and across Southeast Asia: apps that speak Burmese, tools that help small shops, and reminders for people living far from home.",
+  body: "I want to go deeper — a full computer science degree abroad on scholarship — and keep building software for people in Myanmar and across Southeast Asia: apps that speak Burmese, tools that help small shops, and reminders for people living far from home.",
 };
 
 export const bio = {

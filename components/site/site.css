@@ -40,10 +40,6 @@
   margin: 0;
 }
 
-.mm {
-  font-family: var(--font-mm), "Myanmar Sangam MN", "Noto Sans Myanmar", sans-serif;
-  letter-spacing: 0;
-}
 
 /* ───────── Buttons ───────── */
 .btn {
@@ -213,7 +209,6 @@
   gap: 12px;
   margin-bottom: 24px;
 }
-.hello .mm { font-size: 22px; line-height: 1.6; color: var(--s-accent); }
 .hello .eyebrow { font-size: 12px; }
 
 .h1 {
@@ -842,7 +837,6 @@
   gap: 24px;
   flex-wrap: wrap;
 }
-.thanks .mm { font-size: 24px; line-height: 1.7; color: var(--s-accent); display: block; }
 .thanks p { margin: 4px 0 0; color: var(--s-text-2); font-size: 15px; }
 .footer small { font-size: 13px; color: var(--s-text-3); }
 
